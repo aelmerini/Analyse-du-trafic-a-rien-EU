@@ -1,4 +1,3 @@
-# Analyse-du-trafic-a-rien-EU
 # Analyse du trafic aérien mondial
 
 ## Contexte
